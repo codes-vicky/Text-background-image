@@ -1,0 +1,15 @@
+.text-img{
+    font-size: 100px;
+    background-image: url("./download.png");
+    background-size:contain;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;}
+body{
+    color: black;
+    background-color: black;
+    text-align: center;
+    /* position: relative;
+    left: 40%;
+    top: 50%;
+    align-items: center; */
+   }
